@@ -1,6 +1,6 @@
 #  Task 1-2 Create a list of the courses
 
-# so now courses is a lis storing various names in one variable
+# so now courses is a list storing various names in one variable
 courses = [
     "Introduction to Programming",
     "Calculus I",
