@@ -62,4 +62,11 @@ courses.sort()    # unlike the sorted() we used sort() here which means sort() c
 print("\nAlphabetical order using sort:")
 print(courses)   # so after this the og list will change and list will be sorted and stored in A to Z
 
+
 # tasks 13-14 using same sort() to reverse alphabeticaly 
+
+
+courses.sort(reverse=True)
+
+print("\nReverse alphabetical order using sort():")
+print(courses)
